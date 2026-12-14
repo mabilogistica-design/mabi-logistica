@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111111">
+  <title>MABI Logística Ltda. – ME | Cartão Digital</title>
+  <style>
+    :root { color-scheme: dark; --red:#d71920; --bg:#0b0b0b; --panel:#171717; --muted:#bdbdbd; }
+    * { box-sizing: border-box; }
+    body {
+      margin:0; min-height:100vh; padding:28px 16px; display:grid; place-items:center;
+      background: radial-gradient(circle at top, #292929 0, var(--bg) 58%);
+      color:#fff; font-family:Arial, Helvetica, sans-serif;
+    }
+    .card {
+      width:min(100%, 560px); background:var(--panel); border:1px solid #383838;
+      border-top:5px solid var(--red); border-radius:20px; overflow:hidden;
+      box-shadow:0 18px 55px #0009;
+    }
+    header { text-align:center; padding:34px 24px 26px; }
+    .brand { font-size:clamp(28px, 7vw, 40px); font-weight:900; letter-spacing:1.5px; }
+    .brand span { color:var(--red); }
+    .legal { margin-top:7px; color:#ddd; font-size:14px; letter-spacing:2px; }
+    .rule { width:64px; height:4px; background:var(--red); border-radius:9px; margin:22px auto 15px; }
+    .tagline { color:#c9c9c9; font-size:13px; letter-spacing:2px; text-transform:uppercase; }
+    main { padding:0 26px 28px; }
+    h2 { font-size:14px; color:#fff; text-transform:uppercase; letter-spacing:1.5px; margin:4px 0 16px; }
+    .detail { padding:12px 0; border-bottom:1px solid #333; line-height:1.45; overflow-wrap:anywhere; }
+    .label { display:block; color:#aaa; font-size:11px; text-transform:uppercase; letter-spacing:1px; margin-bottom:4px; }
+    .value { font-size:15px; font-weight:600; }
+    a { color:#fff; text-decoration:none; }
+    a:hover { color:#ff555b; }
+    .actions { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:22px; }
+    .button { display:block; text-align:center; padding:13px 10px; border-radius:10px; font-weight:700; font-size:14px; }
+    .primary { background:var(--red); color:white; }
+    .secondary { border:1px solid #555; background:#222; }
+    footer { padding:16px 24px; background:#101010; color:#999; text-align:center; font-size:11px; letter-spacing:1px; }
+    @media (max-width:390px) { .actions { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+  <article class="card">
+    <header>
+      <div class="brand">MABI <span>LOGÍSTICA</span></div>
+      <div class="legal">LTDA – ME</div>
+      <div class="rule"></div>
+      <div class="tagline">Transporte e Logística</div>
+    </header>
+    <main>
+      <h2>Dados da empresa</h2>
+      <div class="detail"><span class="label">CNPJ</span><span class="value">11.770.762/0001-93</span></div>
+      <div class="detail"><span class="label">Inscrição Estadual</span><span class="value">1180054676</span></div>
+      <div class="detail"><span class="label">Telefone / WhatsApp</span><span class="value"><a href="https://wa.me/555996320508">(55) 99632-0508</a></span></div>
+      <div class="detail"><span class="label">E-mail</span><span class="value"><a href="mailto:mabilogistica@gmail.com">mabilogistica@gmail.com</a></span></div>
+      <div class="detail"><span class="label">Endereço</span><span class="value">Rua Garibaldi, 2384<br>Bairro João XXIII<br>São Francisco de Assis/RS</span></div>
+      <div class="actions">
+        <a class="button primary" href="https://wa.me/555996320508">Falar pelo WhatsApp</a>
+        <a class="button secondary" href="mailto:mabilogistica@gmail.com">Enviar e-mail</a>
+        <a class="button secondary" style="grid-column:1/-1" href="https://www.google.com/maps/search/?api=1&query=Rua+Garibaldi%2C+2384%2C+Jo%C3%A3o+XXIII%2C+S%C3%A3o+Francisco+de+Assis%2C+RS">Ver endereço no mapa</a>
+      </div>
+    </main>
+    <footer>MABI LOGÍSTICA · CARTÃO DIGITAL</footer>
+  </article>
+</body>
+</html>
